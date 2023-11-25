@@ -8,4 +8,4 @@ Welcome to the WatchPrivacyDog wiki!
 
 
 [README]: https://github.com/oOJohn6Oo/WatchPrivacyDog/README.md
-[APK optimization record]: dsjflk
+[APK optimization record]: https://github.com/oOJohn6Oo/WatchPrivacyDog/wiki/包体积优化记录
